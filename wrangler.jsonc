@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "meu-site1",
+  "name": "polished-mountain-b438",
   "compatibility_date": "2026-06-01",
   "observability": {
     "enabled": true
